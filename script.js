@@ -9,14 +9,15 @@ const modalImage = document.getElementById("modalImage");
 const modalPlaceholder = document.getElementById("modalPlaceholder");
 
 const certificateImages = {
-  cert1: "media/KSDA-PMI-CERT.jpg",
-  cert2: "media/DEVNET.jpg",
-  cert3: "media/LINUX.jpg",
-  cert4: "media/CCNA-ENTERPRISE.jpg",
-  cert5: "media/CCNA-SRWE.jpg",
-  cert6: "media/CCSTN.jpg",
-  cert7: "media/PYTHON.jpg",
-  cert8: "media/CCNA-INTRO.jpg",
+  cert1: "media/PYTHON.jpg",
+  cert2: "media/KSDA-PMI-CERT.jpg",
+  cert3: "media/CCNA-INTRO.jpg",
+  cert4: "media/CCNA-SRWE.jpg",
+  cert5: "media/CCNA-ENTERPRISE.jpg",
+  cert6: "media/LINUX.jpg",
+  cert7: "media/DEVNET.jpg",
+  cert8: "media/CCSTN.jpg",
+  cert9: "media/CCST-CYBERSECURITY.jpg",
   seminar1: "media/DATA-ANALYTICS.jpg",
   seminar2: "media/SQL-DATA-MANAGEMENT.png"
 };
