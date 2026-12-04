@@ -17,7 +17,7 @@ const certificateImages = {
   cert6: "media/LINUX.jpg",
   cert7: "media/DEVNET.jpg",
   cert8: "media/CCSTN.jpg",
-  cert9: "media/CCST-CYBERSECURITY.jpg",
+  cert9: "media/CCST-CYBERSECURITY.png",
   seminar1: "media/DATA-ANALYTICS.jpg",
   seminar2: "media/SQL-DATA-MANAGEMENT.png"
 };
